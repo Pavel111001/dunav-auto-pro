@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://[ДОМЕЙН]/sitemap.xml
+Sitemap: https://dunav-auto-pro.vercel.app/sitemap.xml
