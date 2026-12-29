@@ -52,10 +52,10 @@ confirmBtn.addEventListener('click', async () => {
     if (!response.ok) throw new Error(response.status);
     form.reset();
     statusEl.className = 'font-bold text-green-800';
-    statusEl.textContent = 'Благодарим! Запитването е изпратено.';
+    statusEl.textContent = 'Благодарим! Получихме запитването Ви и ще се свържем с Вас в най-кратък срок в работно време.';
     dialog.close();
   } catch {
-    const text = 'Запитването не беше изпратено. Опитайте отново или се обадете на 0888 123 456.';
+    const text = 'Запитването не беше изпратено. Моля, обадете се директно на 0888 123 456 или опитайте отново.';
     if (dialog.open) dialogError.textContent = text;
     else { statusEl.className = 'font-bold text-red-700'; statusEl.textContent = text; }
   } finally {
